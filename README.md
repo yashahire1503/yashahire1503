@@ -1,4 +1,16 @@
-## Hi there 👋
+# Hi, I'm [Yash Ahire] 👋
+
+Aspiring Cloud Security Engineer | BCA Graduate
+
+## What I'm working on
+- Learning AWS security (IAM, networking, logging)
+- Building hands-on cloud security projects
+
+## Skills (learning)
+AWS · Linux · Python · Terraform · Git
+
+## Connect
+[LinkedIn](your-link) · [Email](yashahire1503@email)
 
 <!--
 **yashahire1503/yashahire1503** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
